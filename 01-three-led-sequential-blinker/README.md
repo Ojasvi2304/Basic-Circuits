@@ -48,3 +48,7 @@ Tinkercad simulation link: To be added.
 ## 8. Results
 
 Photographs and simulation results will be added after completing the circuit documentation.
+
+## 9. Physical Circuit
+
+![Three LED Sequential Blinker](images/physical_circuit.jpg)
