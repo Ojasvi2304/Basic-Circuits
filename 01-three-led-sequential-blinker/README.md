@@ -43,12 +43,26 @@ The Arduino controls three LEDs through digital output pins. Each LED turns ON a
 
 ## 7. Simulation
 
-Tinkercad simulation link: To be added.
+**Simulation Software:** Tinkercad Circuits
+
+**Simulation Board:** Arduino UNO
+
+The circuit was successfully assembled and simulated using Tinkercad. All three LEDs blink sequentially according to the programmed time delays.
+
+**Simulation Link:** https://www.tinkercad.com/things/8DROzFbfaXL-three-led-sequential-blinker/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard&sharecode=RxdIc9b6c-yjyxqGAA37-qOySeIiugmMb2cFMfYFtHw
 
 ## 8. Results
 
-Photographs and simulation results will be added after completing the circuit documentation.
+- Successfully assembled the three-LED sequential blinking circuit on a physical breadboard.
+- Successfully uploaded and executed the Arduino program.
+- Verified sequential blinking of all three LEDs.
+- Successfully simulated the circuit using Tinkercad.
+- Observed the expected LED behaviour in both physical hardware and simulation.
 
 ## 9. Physical Circuit
 
-![Three LED Sequential Blinker](images/physical_circuit.jpg)
+The circuit was implemented using an Arduino UNO R4-compatible board and a breadboard.
+
+**Hardware Verification:** Successful
+
+**Photographs:** See the `images` folder for photographs of the completed physical circuit.
