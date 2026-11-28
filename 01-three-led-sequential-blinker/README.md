@@ -51,6 +51,8 @@ The circuit was successfully assembled and simulated using Tinkercad. All three 
 
 **Simulation Link:** https://www.tinkercad.com/things/8DROzFbfaXL-three-led-sequential-blinker/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard&sharecode=RxdIc9b6c-yjyxqGAA37-qOySeIiugmMb2cFMfYFtHw
 
+**Note:** The physical circuit uses an Arduino UNO R4-compatible board powered by the Renesas RA4M1 microcontroller, whereas the Tinkercad simulation uses the Arduino UNO. The circuit connections and program logic remain the same.
+
 ## 8. Results
 
 - Successfully assembled the three-LED sequential blinking circuit on a physical breadboard.
@@ -65,4 +67,12 @@ The circuit was implemented using an Arduino UNO R4-compatible board and a bread
 
 **Hardware Verification:** Successful
 
-**Photographs:** See the `images` folder for photographs of the completed physical circuit.
+![Physical Circuit](images/physical_circuit.jpg)
+
+## 10. Learning Outcomes
+
+- Understanding Arduino digital output pins.
+- Learning basic LED interfacing.
+- Understanding current-limiting resistors.
+- Writing and uploading Arduino programs.
+- Understanding delay() and sequential execution.
