@@ -243,7 +243,7 @@ To reproduce it: create a new circuit, add an Arduino Uno, a breadboard, 4 LEDs 
 
 ## License
 
-This project is licensed under the MIT License. Add a `LICENSE` file to the repository root.
+This project is licensed under the [MIT License](LICENSE).
 
 ## Author
 
