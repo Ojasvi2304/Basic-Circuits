@@ -62,7 +62,11 @@ This project drives four LEDs from four Arduino digital pins. Each LED represent
 
 ## Circuit Description
 
-Each LED is wired in the same way:
+The circuit consists of four LEDs connected to Arduino digital pins D2, D3, D4 and D5.
+
+![Circuit Implementation](images/circuit-photo.png)
+
+Each LED is wired in the following way:
 
 ```
 Arduino Pin ──► Resistor (220 Ω) ──► LED Anode (+)
@@ -115,32 +119,11 @@ A full cycle takes 16 × 700 ms = **11.2 seconds**.
 
 ## Code Explanation
 
-### Full source
+### Full Source Code
 
-```cpp
-int led[] = {2, 3, 4, 5};
+The complete Arduino source code is available here:
 
-void setup() 
-{
-  for (int i=0;i<4;++i)
-  {
-    pinMode(led[i],OUTPUT);
-  }
-}
-
-void loop() 
-{
-  for (int num=0;num<16;++num) 
-  {
-    for (int i=0;i<4;++i) 
-    {
-      int bitValue=(num >> i) & 1;
-      digitalWrite(led[i],bitValue);
-    }
-    delay(700);
-  }
-}
-```
+[View Arduino Code](binary_counter.ino)
 
 ### Line-by-line breakdown
 
@@ -208,12 +191,15 @@ Holds the current pattern on the LEDs for 700 ms before moving to the next count
 
 This circuit was simulated on [Tinkercad Circuits](https://www.tinkercad.com/circuits) before building.
 
-- **Simulation link:** `<add your Tinkercad project link here>`
-- **Screenshot:** add an image to `/images` and embed it:
+- **Simulation link:** `[<add your Tinkercad project link here>](https://www.tinkercad.com/things/6l0HFRoLFRt-4-bit-binary-counter/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fthings%2F6l0HFRoLFRt-4-bit-binary-counter&sharecode=tcJdTWFb4i64zEJRCjOPrsFOZGxGub4-j1r9mY15bwM)`
 
-```markdown
+### Tinkercad Circuit Design
+
+![Tinkercad Circuit](images/tinkercad-circuit.png)
+
+### Tinkercad Simulation
+
 ![Tinkercad Simulation](images/tinkercad-simulation.png)
-```
 
 To reproduce it: create a new circuit, add an Arduino Uno, a breadboard, 4 LEDs and 4 resistors, wire them as described in [Pin Mapping](#pin-mapping), open the **Code** panel, switch to **Text**, paste the code, and click **Start Simulation**.
 
