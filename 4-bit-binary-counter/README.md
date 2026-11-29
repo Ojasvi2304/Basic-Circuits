@@ -2,8 +2,6 @@
 
 A simple 4-bit binary up-counter built on an Arduino. Four LEDs display the binary value of a counter that steps from `0000` to `1111` (0 to 15) and then wraps around, one count every 700 ms.
 
-> Part of the **[Basic Circuits](../../)** collection. See the [main README](../../README.md) for other projects.
-
 ![Platform](https://img.shields.io/badge/platform-Arduino-00979D)
 ![Simulator](https://img.shields.io/badge/simulated%20on-Tinkercad-orange)
 ![Language](https://img.shields.io/badge/language-C%2FC%2B%2B-blue)
@@ -22,12 +20,11 @@ A simple 4-bit binary up-counter built on an Arduino. Four LEDs display the bina
 8. [Code Explanation](#code-explanation)
 9. [Simulation on Tinkercad](#simulation-on-tinkercad)
 10. [How to Run](#how-to-run)
-11. [Repository Structure](#repository-structure)
-12. [Customization](#customization)
-13. [Troubleshooting](#troubleshooting)
-14. [Future Improvements](#future-improvements)
-15. [License](#license)
-16. [Author](#author)
+11. [Customization](#customization)
+12. [Troubleshooting](#troubleshooting)
+13. [Future Improvements](#future-improvements)
+14. [License](#license)
+15. [Author](#author)
 
 ---
 
@@ -235,25 +232,6 @@ To reproduce it: create a new circuit, add an Arduino Uno, a breadboard, 4 LEDs 
 3. Open the sketch in the [Arduino IDE](https://www.arduino.cc/en/software).
 4. Select the correct **Board** and **Port** under the *Tools* menu.
 5. Click **Upload**.
-
-## Repository Structure
-
-This project lives in its own folder inside the **Basic Circuits** repository:
-
-```
-basic-circuits/
-├── README.md                       # Repo-level index of all circuits
-├── <first-circuit>/
-└── 4-bit-binary-counter/           # This project
-    ├── binary_counter/
-    │   └── binary_counter.ino      # Arduino sketch
-    ├── images/
-    │   ├── circuit-diagram.png     # Schematic / wiring diagram
-    │   └── tinkercad-simulation.png
-    └── README.md                   # This file
-```
-
-Adjust folder names to match your actual layout. Note: the Arduino IDE requires a `.ino` file to sit inside a folder with the same name (e.g. `binary_counter/binary_counter.ino`).
 
 ## Customization
 
