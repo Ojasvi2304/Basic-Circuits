@@ -248,6 +248,8 @@ This project is licensed under the [MIT License](LICENSE).
 ## Author
 
 **Ojasvi**
+
 Btech in Electronics & Communication
+
 Manipal Institute of Technology 
 
