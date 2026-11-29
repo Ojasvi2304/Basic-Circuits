@@ -191,13 +191,13 @@ Holds the current pattern on the LEDs for 700 ms before moving to the next count
 
 This circuit was simulated on [Tinkercad Circuits](https://www.tinkercad.com/circuits) before building.
 
-- **Simulation link:** `[<add your Tinkercad project link here>](https://www.tinkercad.com/things/6l0HFRoLFRt-4-bit-binary-counter/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fthings%2F6l0HFRoLFRt-4-bit-binary-counter&sharecode=tcJdTWFb4i64zEJRCjOPrsFOZGxGub4-j1r9mY15bwM)`
+- **Simulation link:** [View Tinkercad Project](https://www.tinkercad.com/things/6l0HFRoLFRt-4-bit-binary-counter/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fthings%2F6l0HFRoLFRt-4-bit-binary-counter&sharecode=tcJdTWFb4i64zEJRCjOPrsFOZGxGub4-j1r9mY15bwM)
 
 ### Tinkercad Circuit Design
 
 ![Tinkercad Circuit](images/tinkercad-circuit.png)
 
-### Tinkercad Simulation
+### Tinkercad Simulation Output
 
 ![Tinkercad Simulation](images/tinkercad-simulation.png)
 
