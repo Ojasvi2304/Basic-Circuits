@@ -195,7 +195,7 @@ This circuit was simulated using Tinkercad Circuits.
 
 - **Tinkercad Simulation Output:** [View Simulation Screenshot](images/tinkercad-simulation.png)
 
-- **Live Simulation:** [Open Tinkercad Project][(YOUR_TINKERCAD_LINK)](https://www.tinkercad.com/things/6l0HFRoLFRt-4-bit-binary-counter/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fthings%2F6l0HFRoLFRt-4-bit-binary-counter&sharecode=tcJdTWFb4i64zEJRCjOPrsFOZGxGub4-j1r9mY15bwM)
+- **Live Simulation:** [Open Tinkercad Project](https://www.tinkercad.com/things/6l0HFRoLFRt-4-bit-binary-counter/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fthings%2F6l0HFRoLFRt-4-bit-binary-counter&sharecode=tcJdTWFb4i64zEJRCjOPrsFOZGxGub4-j1r9mY15bwM)
 
 To reproduce it: create a new circuit, add an Arduino Uno, a breadboard, 4 LEDs and 4 resistors, wire them as described in [Pin Mapping](#pin-mapping), open the **Code** panel, switch to **Text**, paste the code, and click **Start Simulation**.
 
