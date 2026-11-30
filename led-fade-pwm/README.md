@@ -2,7 +2,9 @@
 
 An Arduino project that gradually **brightens** and then gradually **dims** an LED using Pulse Width Modulation (PWM). Simulated on [Tinkercad Circuits](https://www.tinkercad.com/circuits).
 
-> Part of the [`basic-circuit`](../) collection, circuit #3.
+![Platform](https://img.shields.io/badge/platform-Arduino-00979D)
+![Simulator](https://img.shields.io/badge/simulated%20on-Tinkercad-orange)
+![Language](https://img.shields.io/badge/language-C%2FC%2B%2B-blue)
 
 ---
 
