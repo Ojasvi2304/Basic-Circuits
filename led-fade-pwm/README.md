@@ -53,7 +53,7 @@ Digital pins can only output `HIGH` (5 V) or `LOW` (0 V), so an LED connected to
 |---|---|---|
 | 1 | Arduino Uno R3 | Any board with a PWM pin on D3 works |
 | 1 | LED (any color) | 5 mm standard |
-| 1 | Resistor (220 Ω typical) | Current limiting; use the value from your circuit |
+| 1 | Resistor (330 Ω typical) | Current limiting; use the value from your circuit |
 | 1 | Breadboard | For prototyping |
 | — | Jumper wires | |
 
