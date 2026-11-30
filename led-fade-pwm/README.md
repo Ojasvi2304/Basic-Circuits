@@ -39,12 +39,19 @@ Digital pins can only output `HIGH` (5 V) or `LOW` (0 V), so an LED connected to
 
 ## Demo
 
-<!-- Replace with your own files -->
-| Tinkercad Simulation | Circuit Screenshot |
-|---|---|
-| `![simulation](images/simulation.gif)` | `![circuit](images/circuit.png)` |
+### Tinkercad Circuit Design
 
-🔗 **Tinkercad link:** _add your public simulation link here_
+![Tinkercad Circuit](images/tinkercad-circuit.png)
+
+### Tinkercad Simulation Output
+
+![Tinkercad Simulation](images/tinkercad-simulation.png)
+
+🔗 **Tinkercad Simulation:** [View Live Circuit](YOUR_TINKERCAD_LINK)
+
+### Physical Circuit
+
+![Physical Circuit](images/circuit.png)
 
 ---
 
@@ -92,28 +99,9 @@ The program steps the value upward in increments of 35 with a 600 ms pause betwe
 
 ## Source Code
 
-```cpp
-int led=3;
+The complete Arduino source code is available here:
 
-void setup() 
-{
-  pinMode(led,OUTPUT);
-}
-
-void loop() 
-{
-  for(int bright=0;bright<256;bright+=35)
-  {
-    analogWrite(led,bright);
-    delay(600);
-  }
-  for(int bright=255;bright>=0;bright-=35)
-  {
-    analogWrite(led,bright);
-    delay(600);
-  }
-}
-```
+📄 [View LED Fade Arduino Code](led_fade_pwm.ino)
 
 ---
 
@@ -250,4 +238,11 @@ Released under the [MIT License](../LICENSE).
 
 ---
 
-⭐ If you found this helpful, consider starring the repository!
+## Author
+
+**Ojasvi Rawat**
+
+Electronics and Communication Engineering  
+MIT Manipal
+
+
