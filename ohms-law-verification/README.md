@@ -2,9 +2,8 @@
 
 A series resistor circuit powered from an Arduino 5 V pin, used to verify Ohm's Law (V = I × R) and Kirchhoff's Voltage Law (KVL) by comparing multimeter readings with theoretical values. The circuit was designed and simulated in Tinkercad, then built on a physical breadboard.
 
-![Platform](https://img.shields.io/badge/platform-Arduino-00979D)
 ![Simulator](https://img.shields.io/badge/simulated%20on-Tinkercad-orange)
-![Language](https://img.shields.io/badge/language-Arduino%20C%2B%2B-blue)
+
 ---
 
 ## Table of Contents
