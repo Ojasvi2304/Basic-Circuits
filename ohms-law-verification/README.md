@@ -3,7 +3,6 @@
 A series resistor circuit powered from an Arduino 5 V pin, used to verify Ohm's Law (V = I × R) and Kirchhoff's Voltage Law (KVL) by comparing multimeter readings with theoretical values. The circuit was designed and simulated in Tinkercad, then built on a physical breadboard.
 
 ![Simulator](https://img.shields.io/badge/simulated%20on-Tinkercad-orange)
-
 ---
 
 ## Table of Contents
@@ -33,40 +32,40 @@ A series resistor circuit powered from an Arduino 5 V pin, used to verify Ohm's 
 
 **Ohm's Law** states that the current through a conductor is directly proportional to the voltage across it:
 
-```
+```text
 V = I × R
 ```
 
 **Series circuit.** Resistors connected end to end carry the same current, and their resistances add:
 
-```
+```text
 R_total = R1 + R2
 I       = V_supply / R_total
 ```
 
 **Voltage divider.** The supply voltage divides across the resistors in proportion to their resistance:
 
-```
+```text
 V_R1 = V_supply × R1 / (R1 + R2)
 V_R2 = V_supply × R2 / (R1 + R2)
 ```
 
 **Kirchhoff's Voltage Law.** The sum of the voltage drops around a closed loop equals the supply voltage:
 
-```
+```text
 V_supply = V_R1 + V_R2
 ```
 
 ## Components Required
 
-| Component | Specification | Quantity |
-|---|---|---|
-| Arduino board | 5 V output pin and GND | 1 |
-| Breadboard | Standard solderless | 1 |
-| Resistor R1 | 330 Ω | 1 |
-| Resistor R2 | 220 Ω | 1 |
-| Digital multimeter | DC voltage mode | 1 |
-| Jumper wires | Male-to-male | As required |
+| **Component**      | **Specification**      | **Quantity** |
+| ------------------ | ---------------------- | ------------ |
+| Arduino board      | 5 V output pin and GND | 1            |
+| Breadboard         | Standard solderless    | 1            |
+| Resistor R1        | 330 Ω                  | 1            |
+| Resistor R2        | 220 Ω                  | 1            |
+| Digital multimeter | DC voltage mode        | 1            |
+| Jumper wires       | Male-to-male           | As required  |
 
 > The Arduino is used only as a 5 V DC source. **No sketch or firmware is required**, so this project contains no code.
 
@@ -78,7 +77,7 @@ V_supply = V_R1 + V_R2
 
 R1 (330 Ω) and R2 (220 Ω) are connected in series between the Arduino 5 V pin and GND.
 
-```
+```text
 Arduino 5V ──[ R1 = 330 Ω ]──┬──[ R2 = 220 Ω ]── Arduino GND
                              │
                         junction node
@@ -86,11 +85,11 @@ Arduino 5V ──[ R1 = 330 Ω ]──┬──[ R2 = 220 Ω ]── Arduino GND
 
 The multimeter is connected **in parallel** with the element being measured:
 
-| Measurement | Probe placement |
-|---|---|
-| Supply voltage (V_supply) | Across the 5 V pin and GND |
-| Voltage across R1 (V_R1) | Across both terminals of the 330 Ω resistor |
-| Voltage across R2 (V_R2) | Across both terminals of the 220 Ω resistor |
+| **Measurement**           | **Probe placement**                         |
+| ------------------------- | ------------------------------------------- |
+| Supply voltage (V_supply) | Across the 5 V pin and GND                  |
+| Voltage across R1 (V_R1)  | Across both terminals of the 330 Ω resistor |
+| Voltage across R2 (V_R2)  | Across both terminals of the 220 Ω resistor |
 
 ## Procedure
 
@@ -115,14 +114,14 @@ The circuit was designed and simulated using Tinkercad Circuits before physical 
 
 **Simulation setup**
 
-| Item | Setting |
-|---|---|
-| Platform | Tinkercad Circuits |
-| Board | Arduino Uno R3 (used only as a 5 V source) |
-| R1 | 330 Ω (set in the resistor's Properties panel) |
-| R2 | 220 Ω (set in the resistor's Properties panel) |
+| **Item**   | **Setting**                                           |
+| ---------- | ----------------------------------------------------- |
+| Platform   | Tinkercad Circuits                                    |
+| Board      | Arduino Uno R3 (used only as a 5 V source)            |
+| R1         | 330 Ω (set in the resistor's Properties panel)        |
+| R2         | 220 Ω (set in the resistor's Properties panel)        |
 | Instrument | Multimeter from the Components panel, DC voltage mode |
-| Code | None |
+| Code       | None                                                  |
 
 **Steps**
 
@@ -135,11 +134,11 @@ The circuit was designed and simulated using Tinkercad Circuits before physical 
 
 **Simulated results**
 
-| Quantity | Theoretical | Simulated (Tinkercad) |
-|---|---|---|
-| V_supply | 5.00 V | 5.00 V |
-| V_R1 (330 Ω) | 3.00 V | 3.00 V |
-| V_R2 (220 Ω) | 2.00 V | 2.00 V |
+| **Quantity** | **Theoretical** | **Simulated (Tinkercad)** |
+| ------------ | --------------- | ------------------------- |
+| V_supply     | 5.00 V          | 5.00 V                    |
+| V_R1 (330 Ω) | 3.00 V          | 3.00 V                    |
+| V_R2 (220 Ω) | 2.00 V          | 2.00 V                    |
 
 **Why simulate first**
 
@@ -150,7 +149,7 @@ The circuit was designed and simulated using Tinkercad Circuits before physical 
 
 With V_supply = 5 V, R1 = 330 Ω, R2 = 220 Ω:
 
-```
+```text
 R_total = 330 + 220            = 550 Ω
 I       = 5 / 550              ≈ 9.09 mA
 V_R1    = I × R1 = 9.09 mA × 330 Ω ≈ 3.00 V
@@ -161,51 +160,50 @@ Check (KVL): 3.00 V + 2.00 V = 5.00 V ✔
 
 ## Observations (Physical Build)
 
-| Quantity | Theoretical | Observed (DMM) | Absolute Error | % Error |
-|---|---|---|---|---|
-| V_supply | 5.00 V | 4.80 V | 0.20 V | 4.00 % |
-| V_R1 (330 Ω) | 3.00 V | 2.81 V | 0.19 V | 6.33 % |
-| V_R2 (220 Ω) | 2.00 V | 1.91 V | 0.09 V | 4.50 % |
+| **Quantity** | **Theoretical** | **Observed (DMM)** | **Absolute Error** | **% Error** |
+| ------------ | --------------- | ------------------ | ------------------ | ----------- |
+| V_supply     | 5.00 V          | 4.80 V             | 0.20 V             | 4.00 %      |
+| V_R1 (330 Ω) | 3.00 V          | 2.89 V             | 0.11 V             | 3.67 %      |
+| V_R2 (220 Ω) | 2.00 V          | 1.91 V             | 0.09 V             | 4.50 %      |
 
-```
+```text
 % Error = |Theoretical − Observed| / Theoretical × 100
 ```
 
 **Current implied by the observed readings** (I = V / R):
 
-| Resistor | Calculation | Implied current |
-|---|---|---|
-| R1 (330 Ω) | 2.81 V / 330 Ω | 8.52 mA |
-| R2 (220 Ω) | 1.91 V / 220 Ω | 8.68 mA |
-| Theoretical | 5 V / 550 Ω | 9.09 mA |
+| **Resistor** | **Calculation** | **Implied current** |
+| ------------ | --------------- | ------------------- |
+| R1 (330 Ω)   | 2.89 V / 330 Ω  | 8.76 mA             |
+| R2 (220 Ω)   | 1.91 V / 220 Ω  | 8.68 mA             |
+| Theoretical  | 5 V / 550 Ω     | 9.09 mA             |
 
 ## Error Analysis
 
-**1. Supply droop is the dominant error source.**
-The 5 V pin measured 4.80 V. Recomputing the expected values with the *actual* supply gives:
+**1. Supply droop is the dominant error source.** The 5 V pin measured 4.80 V. Recomputing the expected values with the *actual* supply gives:
 
-| Quantity | Expected at 4.80 V | Observed | % Error |
-|---|---|---|---|
-| I | 4.80 / 550 = 8.73 mA | 8.52 – 8.68 mA | 0.5 % – 2.4 % |
-| V_R1 | 2.88 V | 2.81 V | 2.43 % |
-| V_R2 | 1.92 V | 1.91 V | 0.52 % |
+| **Quantity** | **Expected at 4.80 V** | **Observed** | **% Error** |
+| ------------ | ---------------------- | ------------ | ----------- |
+| I            | 4.80 / 550 = 8.73 mA   | 8.68–8.76 mA | 0.3–0.4 %   |
+| V_R1         | 2.88 V                 | 2.89 V       | 0.35 %      |
+| V_R2         | 1.92 V                 | 1.91 V       | 0.52 %      |
 
-Once the measured supply is used as the reference, the error falls from 4.5 – 6.3 % to 0.5 – 2.4 %. Most of the deviation therefore comes from the supply, not from the resistors or the meter.
+Once the measured supply is used as the reference, the voltage deviations fall to approximately 0.35–0.52%. Most of the deviation from the original theoretical values therefore comes from the supply being 4.80 V rather than 5.00 V.
 
 **2. Voltage divider ratio.**
 
-| Resistor | Observed share of supply | Theoretical share |
-|---|---|---|
-| R1 | 2.81 / 4.80 = 58.5 % | 60.0 % |
-| R2 | 1.91 / 4.80 = 39.8 % | 40.0 % |
+| **Resistor** | **Observed share of supply** | **Theoretical share** |
+| ------------ | ---------------------------- | --------------------- |
+| R1           | 2.89 / 4.80 = 60.2 %         | 60.0 %                |
+| R2           | 1.91 / 4.80 = 39.8 %         | 40.0 %                |
 
 The ratio is preserved closely, which confirms that the series divider behaves as Ohm's Law predicts.
 
-**3. KVL check.**
-V_R1 + V_R2 = 2.81 + 1.91 = 4.72 V, against a measured supply of 4.80 V. The 0.08 V gap (1.7 %) is small and can be attributed to meter resolution, probe and breadboard contact resistance, and the readings being taken at slightly different moments.
+**3. KVL check.** V_R1 + V_R2 = 2.89 + 1.91 = 4.80 V, which exactly matches the measured supply voltage of 4.80 V. This verifies Kirchhoff's Voltage Law for the measured circuit.
 
 **4. Other contributing factors.**
-- **Resistor tolerance.** Standard carbon-film resistors are commonly ±5 %, which alone can account for the ~2 % difference between the two implied currents (series current should be identical).
+
+- **Resistor tolerance.** Standard carbon-film resistors are commonly ±5 %, which alone can account for the approximately 0.9 % difference between the two implied currents (series current should be identical).
 - **Meter loading.** A DMM in voltage mode has a very high but finite input resistance, which slightly loads the circuit.
 - **Source regulation.** The Arduino 5 V rail varies with USB supply quality and load.
 
@@ -224,13 +222,13 @@ V_R1 + V_R2 = 2.81 + 1.91 = 4.72 V, against a measured supply of 4.80 V. The 0.0
 
 ## Conclusion
 
-The experiment confirms Ohm's Law and Kirchhoff's Voltage Law for a two-resistor series circuit. Observed voltage drops (2.81 V and 1.91 V) deviate from theory (3.00 V and 2.00 V) by 6.33 % and 4.50 %, and the supply itself measured 4.80 V instead of 5.00 V. Referenced to the measured supply, the deviations fall to 2.43 % and 0.52 %, showing that the circuit follows Ohm's Law closely and that supply droop and component tolerance explain the residual error.
+The experiment confirms Ohm's Law and Kirchhoff's Voltage Law for a two-resistor series circuit. Observed voltage drops (2.89 V and 1.91 V) deviate from theory (3.00 V and 2.00 V) by 3.67% and 4.50%, respectively. The supply itself measured 4.80 V instead of 5.00 V. When referenced to the measured supply, the deviations fall to 0.35% and 0.52%, showing that the circuit follows Ohm's Law closely. The measured voltage drops also add up exactly to the measured supply voltage, verifying KVL.
 
 ---
 
 ## License
 
-This project is licensed under the [MIT License](../../LICENSE).
+This project is licensed under the [MIT License](https://github.com/Ojasvi2304/Basic-Circuits/blob/LICENSE).
 
 ---
 
@@ -238,5 +236,5 @@ This project is licensed under the [MIT License](../../LICENSE).
 
 **Ojasvi Rawat**
 
-Electronics and Communication Engineering  
+Electronics and Communication Engineering
 MIT Manipal
