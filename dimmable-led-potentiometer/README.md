@@ -63,7 +63,7 @@ The circuit has two parts: the **input** (potentiometer on analog pin A3) and th
 
 **Circuit Implementation**
 
-![Physical Circuit](images/circuit.png)
+[Physical Circuit](images/circuit.png)
 
 **Potentiometer wiring**
 
