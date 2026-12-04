@@ -256,7 +256,7 @@ To reproduce it: create a new circuit, add an Arduino Uno, a breadboard, 1 LED, 
 
 ## License
 
-This project is licensed under the MIT License.
+This project is licensed under the [MIT License](LICENSE).
 
 ## Author
 
