@@ -46,8 +46,7 @@ A potentiometer acts as an adjustable voltage source. The Arduino measures that 
 - [View Tinkercad Simulation Screenshot](images/tinkercad-simulation.png)
 - [View Physical Circuit](images/circuit.png)
 
-🔗 **Live Simulation:** [Open Tinkercad Project]https://www.tinkercad.com/things/4Y8xXGpS0Eu-voltagelevelwarning/editel?sharecode=mRX9ehdNyB5wJpzp5DyuJo6l8L_HOpAdEvnCbZ3K8Zo
-
+🔗 **Live Simulation:** [Open Tinkercad Project](https://www.tinkercad.com/things/4Y8xXGpS0Eu-voltagelevelwarning?sharecode=iDEL_uNB_vCWxllubYf2_j7-XLCChSh_2OhqjOT6xWQ)
 ---
 
 ## Components Required
