@@ -228,7 +228,7 @@ The experiment confirms Ohm's Law and Kirchhoff's Voltage Law for a two-resistor
 
 ## License
 
-This project is licensed under the [MIT License](https://github.com/Ojasvi2304/Basic-Circuits/blob/LICENSE).
+This project is licensed under the This project is licensed under the [MIT License](../LICENSE).
 
 ---
 
@@ -237,4 +237,5 @@ This project is licensed under the [MIT License](https://github.com/Ojasvi2304/B
 **Ojasvi Rawat**
 
 Electronics and Communication Engineering
+
 MIT Manipal
