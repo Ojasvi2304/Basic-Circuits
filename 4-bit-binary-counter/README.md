@@ -64,7 +64,7 @@ This project drives four LEDs from four Arduino digital pins. Each LED represent
 
 The circuit consists of four LEDs connected to Arduino digital pins D2, D3, D4 and D5.
 
-![Circuit Implementation](images/circuit-photo.png)
+![Circuit Implementation](images/circuit-photo.jpg)
 
 Each LED is wired in the following way:
 
