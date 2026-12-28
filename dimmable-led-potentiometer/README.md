@@ -126,7 +126,7 @@ Duty cycle (%) = (LEDval / 255) × 100
 
 The complete Arduino source code is available here:
 
-[View Arduino Code](dimmable_led_potentiometer.ino)
+[View Arduino Code](dimmable-led-potentiometer.ino)
 
 ### Line-by-line breakdown
 
