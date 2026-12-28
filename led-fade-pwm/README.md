@@ -45,7 +45,7 @@ Digital pins can only output `HIGH` (5 V) or `LOW` (0 V), so an LED connected to
 - [View Tinkercad Simulation Screenshot](images/tinkercad-simulation.png)
 - [View Physical Circuit](images/circuit.png)
 
-🔗 **Live Simulation:** [Open Tinkercad Project]https://www.tinkercad.com/things/fJqECpO6Xtu-led-fade-pwm/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard&sharecode=acSiAhWkBoEi7-6byuxxKiCrOqmjbV6QXyOUBdRwrEc
+🔗 **Live Simulation:** [Open Tinkercad Project](https://www.tinkercad.com/things/fJqECpO6Xtu-led-fade-pwm?sharecode=tdeH7ldYYkxerehyfQXt0CuqDUqclPV3Ol0kPJwDrSA)
 
 ---
 
