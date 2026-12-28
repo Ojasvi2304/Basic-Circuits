@@ -115,7 +115,7 @@ The voltage is then compared with two thresholds:
 
 The complete Arduino source code is available here:
 
-📄 [View Voltage Level Warning Arduino Code](voltage_level_warning.ino)
+📄 [View Voltage Level Warning Arduino Code](voltage-level-warning.ino)
 
 ---
 
